@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kout Nyin MC — Purpur 1.21.11 Java server with Bedrock crossplay. Factions, medieval builds, economy, jobs, and timed boosters.">
+    <meta name="description" content="Kout Nyin MC — Purpur 26.2 Java server with Bedrock crossplay. Factions, medieval builds, economy, jobs, and timed boosters.">
     <meta name="theme-color" content="#060c15">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +66,7 @@
                         <span class="crest__sym">✦</span>
                         <span class="crest__line"></span>
                     </div>
-                    <p class="eyebrow mono">Purpur 1.21.11 · Java + Bedrock Crossplay</p>
+                    <p class="eyebrow mono">Purpur 26.2 · Java + Bedrock Crossplay</p>
                     <h1>Forge your <span class="grad">kingdom</span> among the stars.</h1>
                     <p class="lead">Build empires, claim factions, and trade in living markets. An economy forged for builders—where every block laid, every trade made, shapes the realm.</p>
                     <div class="hero__actions">
@@ -165,8 +165,8 @@
         {{-- ── MARQUEE ── --}}
         <div class="marquee-outer" aria-hidden="true">
             <div class="marquee-track">
-                <span>✦ Medieval Builds</span><span>⚔ Faction Wars</span><span>⟡ Kingdom Treasury</span><span>⬡ Guild Jobs</span><span>◎ War Boosters</span><span>⌬ Secure Trades</span><span>◈ Java + Bedrock</span><span>✦ Purpur 1.21.11</span><span>⟐ Territory Claims</span><span>◎ DynMap Live</span>
-                <span>✦ Medieval Builds</span><span>⚔ Faction Wars</span><span>⟡ Kingdom Treasury</span><span>⬡ Guild Jobs</span><span>◎ War Boosters</span><span>⌬ Secure Trades</span><span>◈ Java + Bedrock</span><span>✦ Purpur 1.21.11</span><span>⟐ Territory Claims</span><span>◎ DynMap Live</span>
+                <span>✦ Medieval Builds</span><span>⚔ Faction Wars</span><span>⟡ Kingdom Treasury</span><span>⬡ Guild Jobs</span><span>◎ War Boosters</span><span>⌬ Secure Trades</span><span>◈ Java + Bedrock</span><span>✦ Purpur 26.2</span><span>⟐ Territory Claims</span><span>◎ DynMap Live</span>
+                <span>✦ Medieval Builds</span><span>⚔ Faction Wars</span><span>⟡ Kingdom Treasury</span><span>⬡ Guild Jobs</span><span>◎ War Boosters</span><span>⌬ Secure Trades</span><span>◈ Java + Bedrock</span><span>✦ Purpur 26.2</span><span>⟐ Territory Claims</span><span>◎ DynMap Live</span>
             </div>
         </div>
 
@@ -189,7 +189,7 @@
                             <p>Java-native performance, Bedrock access through <span class="mono">GeyserMC</span>. Phone, console, or PC—same kingdom, same economy, same progression.</p>
                         </div>
                         <div class="strip__tags">
-                            <span class="tag mono">Java 1.21.11</span>
+                            <span class="tag mono">Java 26.2</span>
                             <span class="tag mono">Bedrock</span>
                             <span class="tag mono">Purpur</span>
                             <span class="tag mono">GeyserMC</span>
@@ -261,7 +261,7 @@
                     </div>
                     <div class="ab__sep" aria-hidden="true">·</div>
                     <div class="ab__stat">
-                        <span class="ab__n mono">1.21.11</span>
+                        <span class="ab__n mono">26.2</span>
                         <span class="ab__v">Purpur Java</span>
                     </div>
                     <div class="ab__spacer" aria-hidden="true"></div>
@@ -439,7 +439,7 @@
                         </div>
                         <div class="mmc">
                             <span class="mmc__k mono">Map Port</span>
-                            <span class="mmc__v mono">:25691</span>
+                            <span class="mmc__v mono">:25575</span>
                         </div>
                     </div>
                 </div>
@@ -462,7 +462,7 @@
                         <div class="ms-bar__right">
                             <span class="ms-coord mono">flat · x 595 · z 1942</span>
                             <a class="ms-open-btn mono"
-                               href="http://15.235.204.92:25691/?worldname=world&mapname=flat&zoom=3&x=595&y=64&z=1942"
+                               href="http://15.235.204.92:25575/"
                                target="_blank" rel="noopener noreferrer">
                                 Open full map ↗
                             </a>
@@ -472,7 +472,7 @@
                     {{-- Map iframe --}}
                     <div class="ms-frame">
                         <iframe
-                            src="http://15.235.204.92:25691/?worldname=world&mapname=flat&zoom=3&x=595&y=64&z=1942"
+                            src="http://15.235.204.92:25575/"
                             class="map-iframe"
                             title="Kout Nyin MC Live World Map"
                             loading="lazy"
@@ -485,9 +485,9 @@
                     <div class="ms-footer">
                         <span class="mono">Scroll to zoom · Drag to pan · Click to get coordinates</span>
                         <a class="mono"
-                           href="http://15.235.204.92:25691/?worldname=world&mapname=flat&zoom=3&x=595&y=64&z=1942"
+                           href="http://15.235.204.92:25575/"
                            target="_blank" rel="noopener noreferrer">
-                            15.235.204.92:25691 ↗
+                            15.235.204.92:25575 ↗
                         </a>
                     </div>
 
@@ -516,7 +516,7 @@
                     <div class="spec-div" aria-hidden="true"></div>
                     <div class="spec-item">
                         <span class="spec-k mono">Version</span>
-                        <span class="spec-v mono">1.21.11</span>
+                        <span class="spec-v mono">26.2</span>
                     </div>
                     <div class="spec-div" aria-hidden="true"></div>
                     <div class="spec-item">
@@ -547,11 +547,11 @@
                             <span class="chapter__label mono">Chapter I · The Gates</span>
                         </header>
                         <h3>Ride in from any platform</h3>
-                        <p>Java on 1.21.11, Bedrock through GeyserMC. Same realm, same economy, same progression — no walls between platforms.</p>
+                        <p>Java on 26.2, Bedrock through GeyserMC. Same realm, same economy, same progression — no walls between platforms.</p>
                         <div class="chapter__tags">
                             <span class="plugin-tag plugin-tag--lit">Geyser-Spigot</span>
                             <span class="plugin-tag plugin-tag--lit">floodgate</span>
-                            <span class="plugin-tag">Purpur 1.21.11</span>
+                            <span class="plugin-tag">Purpur 26.2</span>
                         </div>
                     </article>
 
@@ -723,7 +723,7 @@
                 </div>
 
                 <div class="join-pills">
-                    <span class="pill"><span class="dot dot--cyan"></span>Java 1.21.11</span>
+                    <span class="pill"><span class="dot dot--cyan"></span>Java 26.2</span>
                     <span class="pill"><span class="dot dot--violet"></span>Bedrock Crossplay</span>
                     <span class="pill"><span class="dot dot--gold"></span>Purpur Server</span>
                 </div>
@@ -784,13 +784,13 @@
                     <div class="ft-ip">
                         <span class="ft-ip__label mono">Map</span>
                         <a class="ft-ip__addr mono ft-ip__link"
-                           href="http://15.235.204.92:25691/?worldname=world&mapname=flat&zoom=3&x=595&y=64&z=1942"
+                           href="http://15.235.204.92:25575/"
                            target="_blank" rel="noopener noreferrer">
-                            15.235.204.92:25691 ↗
+                            15.235.204.92:25575 ↗
                         </a>
                     </div>
                     <div class="ft-tags">
-                        <span class="plugin-tag">Java 1.21.11</span>
+                        <span class="plugin-tag">Java 26.2</span>
                         <span class="plugin-tag">Bedrock</span>
                         <span class="plugin-tag">Purpur</span>
                         <span class="plugin-tag">GeyserMC</span>
