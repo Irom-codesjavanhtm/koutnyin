@@ -7,9 +7,9 @@
     <meta name="theme-color" content="#060c15">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
-    <title>Kout Nyin MC — Kingdom Beyond the Stars</title>
+    <title>Kout Nyin MC — Forge Your Kingdom</title>
 </head>
 <body>
 
