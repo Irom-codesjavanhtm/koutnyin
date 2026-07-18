@@ -54,18 +54,12 @@
             {{-- Castle backdrop --}}
             <div class="hero__bg" aria-hidden="true">
                 <img src="/images/castle.png" alt="" class="hero__bg-img">
-                <div class="hero__bg-mist"></div>
                 <div class="hero__bg-overlay"></div>
                 <div class="hero__bg-vignette"></div>
             </div>
 
             <div class="container hero__grid">
                 <div class="hero__copy">
-                    <div class="hero__crest" aria-hidden="true">
-                        <span class="crest__line"></span>
-                        <span class="crest__sym">✦</span>
-                        <span class="crest__line"></span>
-                    </div>
                     <p class="eyebrow mono">Purpur 26.2 · Java + Bedrock Crossplay</p>
                     <h1>Forge your <span class="grad">kingdom</span> among the stars.</h1>
                     <p class="lead">Build empires, claim factions, and trade in living markets. An economy forged for builders—where every block laid, every trade made, shapes the realm.</p>
@@ -86,10 +80,6 @@
 
                     {{-- Treasury plaque --}}
                     <div class="hero-card hero-card--treasury">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--tr"></span>
-                        <span class="hc__corner hc__corner--bl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="hc__head">
                             <span class="hc__emblem">◈</span>
                             <div class="hc__crest-row">
@@ -109,10 +99,6 @@
 
                     {{-- Guild Work plaque --}}
                     <div class="hero-card hero-card--guild">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--tr"></span>
-                        <span class="hc__corner hc__corner--bl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="hc__head">
                             <span class="hc__emblem">⟐</span>
                             <div class="hc__crest-row">
@@ -132,10 +118,6 @@
 
                     {{-- War Season plaque --}}
                     <div class="hero-card hero-card--war">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--tr"></span>
-                        <span class="hc__corner hc__corner--bl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="hc__head">
                             <span class="hc__emblem">✦</span>
                             <div class="hc__crest-row">
@@ -273,10 +255,6 @@
 
                     {{-- Factions — featured wide (2 cols) --}}
                     <article class="ag-card ag-card--factions ag-card--featured glass">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--tr"></span>
-                        <span class="hc__corner hc__corner--bl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="ag-card__orb" aria-hidden="true"></div>
                         <div class="ag-card__head">
                             <div class="ag-icon ag-icon--lg">✦</div>
@@ -297,8 +275,6 @@
 
                     {{-- Economy --}}
                     <article class="ag-card ag-card--economy glass">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="ag-icon">⟡</div>
                         <div class="bento__chip mono">ECONOMY</div>
                         <h3>The Royal Treasury</h3>
@@ -312,8 +288,6 @@
 
                     {{-- Auctions --}}
                     <article class="ag-card ag-card--auctions glass">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="ag-icon">⬡</div>
                         <div class="bento__chip mono">AUCTIONS</div>
                         <h3>The Grand Market</h3>
@@ -326,8 +300,6 @@
 
                     {{-- Trades --}}
                     <article class="ag-card ag-card--trades glass">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="ag-icon">⌬</div>
                         <div class="bento__chip mono">TRADES &amp; ESSENTIALS</div>
                         <h3>Merchant Pacts</h3>
@@ -341,8 +313,6 @@
 
                     {{-- Jobs --}}
                     <article class="ag-card ag-card--jobs glass">
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <div class="ag-icon">⟐</div>
                         <div class="bento__chip mono">GUILD WORK</div>
                         <h3>Jobs</h3>
@@ -358,11 +328,6 @@
 
                 {{-- Full-width War Boosters banner --}}
                 <article class="ag-banner glass">
-                    <span class="hc__corner hc__corner--tl"></span>
-                    <span class="hc__corner hc__corner--tr"></span>
-                    <span class="hc__corner hc__corner--bl"></span>
-                    <span class="hc__corner hc__corner--br"></span>
-                    <div class="ag-banner__orb" aria-hidden="true"></div>
                     <div class="ag-banner__left">
                         <div class="ag-icon ag-icon--lg">◎</div>
                         <div>
@@ -540,8 +505,6 @@
 
                     <article class="chapter glass">
                         <span class="chapter__num-bg mono" aria-hidden="true">I</span>
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <header class="chapter__head">
                             <div class="chapter__icon">⚔</div>
                             <span class="chapter__label mono">Chapter I · The Gates</span>
@@ -557,8 +520,6 @@
 
                     <article class="chapter glass">
                         <span class="chapter__num-bg mono" aria-hidden="true">II</span>
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <header class="chapter__head">
                             <div class="chapter__icon">⚒</div>
                             <span class="chapter__label mono">Chapter II · The Guild</span>
@@ -575,8 +536,6 @@
 
                     <article class="chapter glass">
                         <span class="chapter__num-bg mono" aria-hidden="true">III</span>
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <header class="chapter__head">
                             <div class="chapter__icon">◈</div>
                             <span class="chapter__label mono">Chapter III · The Market</span>
@@ -593,8 +552,6 @@
 
                     <article class="chapter glass">
                         <span class="chapter__num-bg mono" aria-hidden="true">IV</span>
-                        <span class="hc__corner hc__corner--tl"></span>
-                        <span class="hc__corner hc__corner--br"></span>
                         <header class="chapter__head">
                             <div class="chapter__icon">⬡</div>
                             <span class="chapter__label mono">Chapter IV · The War</span>
@@ -705,12 +662,7 @@
         <section id="join" class="section section--cta">
             <div class="container">
 
-                <div class="join-head">
-                    <div class="hero__crest hero__crest--lg" aria-hidden="true">
-                        <span class="crest__line"></span>
-                        <span class="crest__sym">⚜</span>
-                        <span class="crest__line"></span>
-                    </div>
+                    <div class="join-head">
                     <p class="eyebrow mono">Enter the Realm</p>
                     <h2 class="join-head__h">The gates are open.<br>The kingdom awaits.</h2>
                     <p class="muted join-head__sub">Copy the IP, rally your allies, and build something the realm will remember.</p>
